@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Catalogue</title>
+  <style>
+    /* Modern Reset & Base Typography */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ffffff;
+      color: #333;
+      padding: 30px;
+      margin: 0;
+    }
+
+    /* Page Intro Styling */
+    h2 {
+      color: #2c3e50;
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+    p {
+      color: #7f8c8d;
+      font-size: 1rem;
+      margin-bottom: 30px;
+    }
+
+    /* Dynamic Flexbox/Grid Container for Books */
+    .catalogue-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 30px;
+      padding: 5px;
+    }
+
+    /* Individual Book Card Structure */
+    .book-card {
+      background: #ffffff;
+      border: 1px solid #eaeaea;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+      transition: all 0.3s ease;
+    }
+    .book-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(178, 173, 127, 0.25);
+      border-color: #b2ad7f;
+    }
+
+    /* Image Wrapper to keep uniform alignment */
+    .image-container {
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 15px;
+    }
+    .image-container img {
+      max-height: 100%;
+      max-width: 120px;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Book Details styling */
+    .book-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #2c3e50;
+      margin-bottom: 8px;
+      line-height: 1.4;
+      display: -webkit-box;
+      -webkit-line-clamp: 2; /* Clips title to 2 lines for uniform card sizing */
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      height: 2.8em;
+    }
+    .book-author {
+      font-size: 0.8rem;
+      color: #7f8c8d;
+      margin-bottom: 12px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis; /* Adds "..." if author names are too long */
+    }
+    .book-price {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #186c08; /* Theme green for matching registration header colors */
+      margin-bottom: 15px;
+    }
+
+    /* Interactive Action Button */
+    .book-card input[type="submit"] {
+      width: 100%;
+      padding: 10px;
+      background-color: #b2ad7f;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+    .book-card input[type="submit"]:hover {
+      background-color: #9a956b;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>CSE & Allied Branches - International Textbook Catalogue</h2>
+  <p>Select your required textbooks from the international curriculum below:</p>
+
+  <div class="catalogue-grid">
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://img.bookchor.com/images/cover/591/9788120340077.jpg" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">Introduction to Algorithms (4th Edition)</div>
+        <div class="book-author">Thomas H. Cormen, Charles E. Leiserson</div>
+      </div>
+      <div>
+        <div class="book-price">₹6,500</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/book/o/s/q/artificial-intelligence-original-imah82hycbfmnsah.jpeg?q=90" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">Artificial Intelligence: A Modern Approach</div>
+        <div class="book-author">Stuart Russell, Peter Norvig</div>
+      </div>
+      <div>
+        <div class="book-price">₹5,200</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://m.media-amazon.com/images/I/513xO6gL6eL._AC_UF1000,1000_QL80_.jpg" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">Operating System Concepts</div>
+        <div class="book-author">Abraham Silberschatz, Peter B. Galvin</div>
+      </div>
+      <div>
+        <div class="book-price">₹3,800</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://m.media-amazon.com/images/I/61Lvnv9+CML.jpg" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">An Introduction to Statistical Learning</div>
+        <div class="book-author">Gareth James, Daniela Witten</div>
+      </div>
+      <div>
+        <div class="book-price">₹4,500</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://m.media-amazon.com/images/I/61LwqlY3MpL._AC_UF1000,1000_QL80_.jpg" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">Computer Networking: A Top-Down Approach</div>
+        <div class="book-author">James Kurose, Keith Ross</div>
+      </div>
+      <div>
+        <div class="book-price">₹4,100</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://m.media-amazon.com/images/I/51F5fJXhgFL._UF1000,1000_QL80_.jpg" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">Computer Security: Principles and Practice</div>
+        <div class="book-author">William Stallings, Lawrie Brown</div>
+      </div>
+      <div>
+        <div class="book-price">₹4,800</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK0LVbixkeHn7xWWW2BZCAbempXQFpuJ2wO5kpx3BFWSvpves8XJoIylX7&s=10" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">Database System Concepts</div>
+        <div class="book-author">Abraham Silberschatz, Henry F. Korth</div>
+      </div>
+      <div>
+        <div class="book-price">₹3,950</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://m.media-amazon.com/images/I/816xr5ywK9L._AC_UF1000,1000_QL80_.jpg" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">Software Engineering: A Practitioner's Approach</div>
+        <div class="book-author">Roger S. Pressman, Bruce Maxim</div>
+      </div>
+      <div>
+        <div class="book-price">₹4,200</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://m.media-amazon.com/images/I/71bep-w9z9L._AC_UF350,350_QL50_.jpg" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">Designing the Internet of Things</div>
+        <div class="book-author">Adrian McEwen, Hakim Cassimally</div>
+      </div>
+      <div>
+        <div class="book-price">₹2,900</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+    <div class="book-card">
+      <div class="image-container">
+        <img src="https://m.media-amazon.com/images/I/61tfoRck4HL._AC_UF1000,1000_QL80_.jpg" alt="Book Cover">
+      </div>
+      <div>
+        <div class="book-title">Compilers: Principles, Techniques, and Tools</div>
+        <div class="book-author">Alfred V. Aho, Monica S. Lam</div>
+      </div>
+      <div>
+        <div class="book-price">₹5,100</div>
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

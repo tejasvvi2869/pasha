@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Academic Catalogue</title>
+ </head>
+ <body>
+
+  <h2>CSE & Allied Branches - International Textbook Catalogue</h2>
+  <p>Select your required textbooks from the international curriculum below:</p>
+
+  <!-- Table for books structure -->
+  <table border="1" cellpadding="10" cellspacing="0" width="100%">
+    <tr bgcolor="#f2f2f2">
+      <th width="15%">Book Cover</th>
+      <th width="35%">Book Title</th>
+      <th width="25%">Author(s)</th>
+      <th width="15%">Price</th>
+      <th width="10%">Action</th>
+    </tr>
+
+    <!-- Book 1: Core CSE -->
+    <tr>
+      <td align="center">
+        <img src="https://img.bookchor.com/images/cover/591/9788120340077.jpg" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>Introduction to Algorithms</b> (4th Edition)</td>
+      <td>Thomas H. Cormen, Charles E. Leiserson</td>
+      <td>₹6,500</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+
+    <!-- Book 2: AI & ML -->
+    <tr>
+      <td align="center">
+        <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/book/o/s/q/artificial-intelligence-original-imah82hycbfmnsah.jpeg?q=90" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>Artificial Intelligence: A Modern Approach</b></td>
+      <td>Stuart Russell, Peter Norvig</td>
+      <td>₹5,200</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+
+    <!-- Book 3: Core CSE / OS -->
+    <tr>
+      <td align="center">
+        <img src="https://m.media-amazon.com/images/I/513xO6gL6eL._AC_UF1000,1000_QL80_.jpg" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>Operating System Concepts</b></td>
+      <td>Abraham Silberschatz, Peter B. Galvin</td>
+      <td>₹3,800</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+
+    <!-- Book 4: Data Science -->
+    <tr>
+      <td align="center">
+        <img src="https://m.media-amazon.com/images/I/61Lvnv9+CML.jpg" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>An Introduction to Statistical Learning</b></td>
+      <td>Gareth James, Daniela Witten</td>
+      <td>₹4,500</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+
+    <!-- Book 5: Computer Networks -->
+    <tr>
+      <td align="center">
+        <img src="https://m.media-amazon.com/images/I/61LwqlY3MpL._AC_UF1000,1000_QL80_.jpg" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>Computer Networking: A Top-Down Approach</b></td>
+      <td>James Kurose, Keith Ross</td>
+      <td>₹4,100</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+
+    <!-- Book 6: Cyber Security -->
+    <tr>
+      <td align="center">
+        <img src="https://m.media-amazon.com/images/I/51F5fJXhgFL._UF1000,1000_QL80_.jpg" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>Computer Security: Principles and Practice</b></td>
+      <td>William Stallings, Lawrie Brown</td>
+      <td>₹4,800</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+
+    <!-- Book 7: Core CSE / DBMS -->
+    <tr>
+      <td align="center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK0LVbixkeHn7xWWW2BZCAbempXQFpuJ2wO5kpx3BFWSvpves8XJoIylX7&s=10" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>Database System Concepts</b></td>
+      <td>Abraham Silberschatz, Henry F. Korth</td>
+      <td>₹3,950</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+
+    <!-- Book 8: Software Engineering -->
+    <tr>
+      <td align="center">
+        <img src="https://m.media-amazon.com/images/I/816xr5ywK9L._AC_UF1000,1000_QL80_.jpg" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>Software Engineering: A Practitioner's Approach</b></td>
+      <td>Roger S. Pressman, Bruce Maxim</td>
+      <td>₹4,200</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+
+    <!-- Book 9: IoT / Embedded Systems -->
+    <tr>
+      <td align="center">
+        <img src="https://m.media-amazon.com/images/I/71bep-w9z9L._AC_UF350,350_QL50_.jpg" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>Designing the Internet of Things</b></td>
+      <td>Adrian McEwen, Hakim Cassimally</td>
+      <td>₹2,900</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+
+    <!-- Book 10: Compiler Design -->
+    <tr>
+      <td align="center">
+        <img src="https://m.media-amazon.com/images/I/61tfoRck4HL._AC_UF1000,1000_QL80_.jpg" alt="[Book Cover]" width="80" height="100">
+      </td>
+      <td><b>Compilers: Principles, Techniques, and Tools</b></td>
+      <td>Alfred V. Aho, Monica S. Lam</td>
+      <td>₹5,100</td>
+      <td align="center">
+        <form action="cart.html" method="get">
+          <input type="submit" value="Add to Cart">
+        </form>
+      </td>
+    </tr>
+  </table>
+
+ </body>
+</html>

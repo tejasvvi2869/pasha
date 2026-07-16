@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Cart</title>
+</head>
+<body>
+    <h2>Your Shopping Cart</h2>
+
+    <table border="1" cellpadding="10" width="80%" cellspacing="0">
+        <tr bgcolor="#f2f2f2">
+            <th>Item Title</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <!-- These IDs will be filled automatically by the script below -->
+            <td id="display-title">No items added yet.</td>
+            <td id="display-qty" align="center">-</td>
+            <td id="display-price" align="center">-</td>
+        </tr>
+        <tr bgcolor="#fafafa">
+            <td><b>Total Amount</b></td>
+            <td align="center">-</td>
+            <td id="display-total" align="center"><b>-</b></td>
+        </tr>
+    </table>
+    
+    <br>
+    <input type="button" value="Proceed to Checkout">
+    <button type="button" onclick="clearCart()">Empty Cart</button>
+
+    <script>
+        // When the page opens inside the iframe, look for data saved in memory
+        var savedTitle = localStorage.getItem("cartBookTitle");
+        var savedPrice = localStorage.getItem("cartBookPrice");
+
+        // If data exists, change the table cells from placeholder text to real data
+        if (savedTitle && savedPrice) {
+            document.getElementById("display-title").innerHTML = "<b>" + savedTitle + "</b>";
+            document.getElementById("display-qty").innerHTML = "1";
+            document.getElementById("display-price").innerHTML = savedPrice;
+            document.getElementById("display-total").innerHTML = "<b>" + savedPrice + "</b>";
+        }
+
+        // Option to reset/empty the cart
+        function clearCart() {
+            localStorage.clear();
+            window.location.reload();
+        }
+    </script>
+</body>
+</html>

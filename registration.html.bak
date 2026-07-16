@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration</title>
+  <style>
+    /* Centers the form in the iframe wrapper */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 85vh;
+    }
+
+    /* The Registration Container Card */
+    #reg-card {
+      background: #ffffff;
+      padding: 35px;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      border: 1px solid #eaeaea;
+    }
+
+    /* Modern Styled Header */
+    h2 {
+      background-color: rgba(24, 108, 8, 0.85); /* Slightly refined theme green */
+      color: #ffffff; /* Bright white text looks cleaner than yellow on dark green */
+      text-align: center;
+      margin: -35px -35px 25px -35px; /* Spans the top of the card completely */
+      padding: 15px;
+      font-size: 1.4rem;
+      font-weight: 600;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #555;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* Uniform inputs for Text, Email, and Dropdown fields */
+    input[type="text"],
+    input[type="email"],
+    select {
+      width: 100%;
+      padding: 10px 14px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      box-sizing: border-box;
+      background-color: #fafafa;
+      font-family: inherit;
+      transition: all 0.2s ease-in-out;
+    }
+
+    /* Target focus rings for text inputs and selection boxes */
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    select:focus {
+      border-color: #b2ad7f;
+      background-color: #fff;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(178, 173, 127, 0.25);
+    }
+
+    /* Primary Registration Action Button */
+    input[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      background-color: #b2ad7f;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      margin-top: 5px;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #9a956b;
+    }
+  </style>
+</head>
+<body>
+
+  <form id="reg-card">
+    <h2>New Student Registration</h2>
+    
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+
+    <label for="email">Email ID:</label>
+    <input type="email" id="email" name="email" placeholder="name@example.com">
+
+    <label for="branch">Branch:</label>
+    <select id="branch" name="branch">
+      <option value="" disabled selected>Select your branch</option>
+      <option>CSE</option>
+      <option>CSE(AIML)</option>
+      <option>CSE(DS)</option>
+      <option>CSE(CS)</option>
+      <option>IT</option>
+    </select>
+
+    <input type="submit" value="Register">
+  </form>
+
+</body>
+</html>

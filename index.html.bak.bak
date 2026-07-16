@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CVR College of Engineering Portal</title>
+  <style>
+    /* Modern Reset & Typography */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      
+      /* --- FIXES ARE HERE --- */
+      /* 1. Use a direct link to an image file (.jpg, .png) */
+      background-image: url('https://cvr.ac.in/p/p97354601382443/DJI_0809.jpg');
+      
+      /* 2. Make sure the background scales nicely and doesn't warp */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed; /* Keeps the background static while scrolling */
+    }
+
+    /* Elegant Header */
+    header {
+      background-color: #b2ad7f;
+      color: #ffffff;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .logo-container img {
+      height: 100px;
+      width: 100px;
+      object-fit: cover;
+      border-radius: 8px;
+      background: white;
+      padding: 4px;
+    }
+    .title-container {
+      margin-left: 30px;
+    }
+    .title-container h1 {
+      font-size: 2rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    }
+    .title-container p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background-color: #ffffff;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      z-index: 10;
+    }
+    nav a {
+      text-decoration: none;
+      color: #4a4a4a;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 10px 20px;
+      margin: 0 8px;
+      border-radius: 20px;
+      transition: all 0.3s ease;
+    }
+    nav a:hover {
+      background-color: #b2ad7f;
+      color: white;
+    }
+
+    /* Main Content & Iframe Wrapper */
+    main {
+      flex: 1;
+      padding: 30px;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .iframe-container {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      border: 1px solid #e0e0e0;
+    }
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      display: block;
+    }
+
+    /* Sleek Footer */
+    footer {
+      background-color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #666;
+      border-top: 1px solid #e0e0e0;
+      margin-top: auto;
+    }
+    .heart {
+      color: #e25555;
+    }
+  </style>
+</head>
+<body> <header>
+    <div class="logo-container">
+      <img src="https://i.pinimg.com/736x/cc/9b/be/cc9bbe385309a5ee04fa0a305cbd01cf.jpg" alt="CVR Logo">
+    </div>
+    <div class="title-container">
+      <h1>CVR College of Engineering</h1>
+      <p>Vastunagar, Mangalpalli(V), Ibrahimpatnam(M), Hyderabad - 501510, Telangana</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="home.html" target="main-frame">Home</a>
+    <a href="login.html" target="main-frame">Login</a>
+    <a href="registration.html" target="main-frame">Registrations</a>
+    <a href="catalogue.html" target="main-frame">Catalogue</a>
+    <a href="cart.html" target="main-frame">Cart</a>
+  </nav>
+
+  <main>
+    <div class="iframe-container">
+      <iframe src="home.html" name="main-frame" title="Content Window"></iframe>
+    </div>
+  </main>
+
+  <footer>
+    <p>Made with <span class="heart">&hearts;</span> for CVR College of Engineering</p>
+  </footer>
+
+</body>
+</html>
